@@ -1,0 +1,3 @@
+[submodule "vendor/notes"]
+	path = vendor/notes
+	url = https://github.com/bbv2v1/cr-tenant-b-public.git
