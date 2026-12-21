@@ -1,0 +1,27 @@
+parameters:
+    level: 8
+    paths:
+        - GhChunk00.php
+        - GhChunk01.php
+        - GhChunk02.php
+        - GhChunk03.php
+        - GhChunk04.php
+        - GhChunk05.php
+        - GhChunk06.php
+        - GhChunk07.php
+        - GhChunk08.php
+        - GhChunk09.php
+        - GhChunk10.php
+        - GhChunk11.php
+        - GhChunk12.php
+        - GhChunk13.php
+        - GhChunk14.php
+        - GhChunk15.php
+        - GhChunk16.php
+        - GhChunk17.php
+        - GhChunk18.php
+        - GhChunk19.php
+        - GhChunk20.php
+        - GhChunk21.php
+        - GhChunk22.php
+        - GhChunk23.php
