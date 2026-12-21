@@ -1,13 +1,19 @@
 {
   "name": "bbv2v1-0/cr-org-review-control",
-  "description": "Owned PHPStan review baseline",
+  "description": "Owned PHPStan cache-isolation scanner",
   "type": "project",
   "require": {
     "php": ">=8.1"
   },
   "require-dev": {
-    "phpstan/phpstan": "2.3.7"
+    "phpstan/phpstan": "2.9.27"
   },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://bitbucket.org/rivera-rt951739/cr-composer-fixture/raw/5516436e50d06cf818c1ee9a8ebbe33507471d46"
+    }
+  ],
   "autoload": {
     "psr-4": {
       "OrgControl\\": ""
@@ -15,4 +21,3 @@
   },
   "config": {}
 }
-
